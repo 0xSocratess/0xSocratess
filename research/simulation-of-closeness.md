@@ -3,23 +3,37 @@
 **Status:** Working paper  
 **Area:** Philosophy of AI · Human–AI interaction · Philosophy of mind
 
-## Research focus
+## Abstract
 
-This project examines the experience of closeness that can arise in interactions between people and conversational AI systems. It asks how an artificial system can produce an experience of being heard, recognised, or understood, and what philosophical significance that experience has.
+Debates about AI companionship often turn on whether artificial systems can genuinely feel, understand, or participate in relationships. This paper argues that the debate needs a more precise account of what is happening when people experience intimacy with conversational AI. A user's comfort, attachment, and vulnerability in such interactions can be genuine even when the system's participation in a reciprocal relationship remains uncertain.
 
-The central issue is not simply whether an AI system genuinely feels or understands. It is also how users interpret and experience interactions that appear attentive, responsive, and emotionally meaningful.
+Drawing on Jasmine Gunkel's account of intimacy, Martin Buber's distinction between I–Thou and I–It relations, Emmanuel Levinas's account of alterity, and Aristotle's reflections on friendship, the paper distinguishes emotional responsiveness from reciprocity. It proposes a **receiver condition**: for an exchange to count as reciprocal intimacy, the receiving party must participate from a standpoint of its own, such that something is genuinely at stake for it in how the exchange unfolds. The argument does not assume that only humans could satisfy this condition, nor does it attempt to settle whether machines could ever be conscious. Instead, it shifts the question from whether AI can produce convincing signs of emotional understanding to what participation in intimacy requires.
 
-## Guiding questions
+## Central claim
 
-- What does it mean to feel understood by an artificial system?
-- How should we distinguish the experience of being understood from the existence of genuine understanding?
-- Can AI-mediated interactions produce forms of perceived intimacy without the reciprocal features ordinarily associated with human relationships?
-- What does this reveal about recognition, vulnerability, and the conditions of human connection?
+**A person's experience of closeness with an AI can be real without establishing that the AI participates in a reciprocal intimate relationship.**
 
-## Philosophical significance
+The paper therefore distinguishes:
+- the reality and significance of the user's emotional experience;
+- the system's capacity to produce responsive, emotionally expressive interaction; and
+- the further question of whether the system participates as an independently situated subject.
 
-The project brings questions about understanding, recognition, and interpersonal relations into conversation with contemporary human–AI interaction. It aims to clarify the difference between the user's experience and claims about the system's inner states, while examining the ethical implications of that distinction.
+This distinction is intended to avoid two opposing mistakes: dismissing users' experiences as unreal, and treating emotional responsiveness as sufficient evidence of reciprocity.
 
-## Status note
+## Philosophical approach
 
-This is a working paper, not a peer-reviewed publication.
+The paper engages with:
+- **Jasmine Gunkel:** intimacy, hiddenness, and importance;
+- **Martin Buber:** I–Thou and I–It relations;
+- **Emmanuel Levinas:** alterity and the independence of the Other;
+- **Aristotle:** friendship and the conditions of mutual relationship.
+
+These frameworks are used to clarify the conceptual problem, not to claim that they directly settle the status of present-day AI systems.
+
+## Scope and qualification
+
+The argument does not claim that AI companionship is necessarily harmful or emotionally worthless. It also does not claim that biological humanity is a necessary condition of intimacy. The possibility of artificial systems possessing relevant forms of experience or agency remains open. The paper's concern is with what can—and cannot—be inferred from responsive behaviour and the user's experience alone.
+
+## Status
+
+This is an independent working paper and has not been peer reviewed or published. This page presents its central question and contribution; it is not the full manuscript or complete bibliography.
