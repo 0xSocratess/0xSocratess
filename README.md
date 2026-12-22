@@ -1,8 +1,8 @@
 # Kehinde Olawale
 
-**Philosophy Graduate · Independent Researcher · AI, Ethics & Society**
+**B.A. Philosophy Graduate · Independent Researcher · AI, Ethics & Society**
 
-I am a philosophy graduate from **Obafemi Awolowo University, Nigeria**, interested in how philosophical inquiry can help us understand emerging technologies, human experience, and the ethical and political questions shaping contemporary society.
+I hold a completed Bachelor of Arts degree in Philosophy from **Obafemi Awolowo University, Nigeria**, interested in how philosophical inquiry can help us understand emerging technologies, human experience, and the ethical and political questions shaping contemporary society.
 
 My work brings together traditional philosophical questions and contemporary problems in artificial intelligence, consciousness, ethics, and human existence. I am also interested in building practical digital tools that support access to knowledge and research.
 
@@ -58,7 +58,7 @@ A proposed project exploring how advances in AI challenge and reshape questions 
 ## Education
 
 **Obafemi Awolowo University (OAU)**  
-Bachelor’s degree in Philosophy · Nigeria
+Bachelor of Arts (B.A.) in Philosophy · Completed · Nigeria
 
 ## What I am working toward
 
