@@ -9,7 +9,7 @@ Phone: +234 814 185 3969
 ## Education
 
 **Obafemi Awolowo University**, Ile-Ife, Nigeria  
-Bachelor's degree in Philosophy | CGPA: 3.95/5.00
+Bachelor of Arts (B.A.) in Philosophy | Completed | CGPA: 3.95/5.00
 
 ## Research interests
 
