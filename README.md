@@ -6,7 +6,7 @@ I am a philosophy graduate from **Obafemi Awolowo University, Nigeria**, interes
 
 My work brings together traditional philosophical questions and contemporary problems in artificial intelligence, consciousness, ethics, and human existence. I am also interested in building practical digital tools that support access to knowledge and research.
 
-[LinkedIn](https://www.linkedin.com/in/kehindeolawale) · [GitHub](https://github.com/0xSocratess)
+[Academic CV](Kehinde_Olawale_Academic_CV.md) · [LinkedIn](https://www.linkedin.com/in/kehindeolawale) · [GitHub](https://github.com/0xSocratess)
 
 ---
 
